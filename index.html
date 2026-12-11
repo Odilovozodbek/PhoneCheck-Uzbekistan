@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1224">
+  <meta name="description" content="Telefon xarididan oldin IMEI formatini tekshiring va xavfsiz xarid bo‘yicha tavsiyalar oling.">
+  <title>PhoneCheck Uzbekistan — Telefonni xavfsiz xarid qiling</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">✓</span> PhoneCheck <span class="brand-country">UZ</span></a>
+    <a class="nav-link" href="#guide">Xaridor qo‘llanmasi</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> ISHONCHLI XARID UCHUN YORDAMCHI</div>
+      <h1>Telefonni xarid qilishdan oldin <span>tekshiring.</span></h1>
+      <p class="hero-copy">IMEI raqami formatini tekshiring, rasmiy manbalarga o‘ting va bo‘lib to‘lash yoki kredit masalasida nimalarni aniqlash kerakligini biling.</p>
+
+      <section class="checker panel" aria-labelledby="checker-title">
+        <div class="panel-heading">
+          <div>
+            <div class="step-label">01 / IMEI TEKSHIRUVI</div>
+            <h2 id="checker-title">IMEI raqamini kiriting</h2>
+          </div>
+          <span class="lock-icon" aria-hidden="true">⌑</span>
+        </div>
+        <label for="imei">15 xonali IMEI</label>
+        <div class="input-row">
+          <input id="imei" inputmode="numeric" autocomplete="off" maxlength="17" placeholder="Masalan: 123456789012345" aria-describedby="imei-help">
+          <button id="check-button" type="button">Tekshirish <span aria-hidden="true">→</span></button>
+        </div>
+        <p id="imei-help" class="hint">IMEI raqamini telefon sozlamalaridan yoki *#06# orqali ko‘rishingiz mumkin.</p>
+        <div id="result" class="result" role="status" aria-live="polite" hidden></div>
+        <p class="privacy-note"><span>●</span> Ushbu demo IMEI raqamingizni serverga yubormaydi va saqlamaydi.</p>
+      </section>
+      <div class="trust-row"><span>✓ Bepul format tekshiruvi</span><span>✓ O‘zbek tilida</span><span>✓ Xaridor uchun qo‘llanma</span></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-kicker">NIMALARNI ANIQLASH KERAK?</div>
+      <h2>Xariddan oldingi muhim tekshiruvlar</h2>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon blue">⌕</div><h3>IMEI holati</h3><p>IMEI ro‘yxatdan o‘tgan-o‘tmaganini rasmiy UZIMEI xizmati orqali alohida tekshiring.</p><a href="https://uzimei.uz/" target="_blank" rel="noopener noreferrer">UZIMEI rasmiy sayti ↗</a></article>
+        <article class="feature-card"><div class="feature-icon violet">▤</div><h3>Kredit va bo‘lib to‘lash</h3><p>Sotuvchidan qurilma uchun to‘lovlar to‘liq yakunlanganini tegishli bank yoki do‘kon orqali tasdiqlashni so‘rang.</p><span class="tag">Hamkor integratsiyasi talab qilinadi</span></article>
+        <article class="feature-card"><div class="feature-icon green">✓</div><h3>Xarid xavfsizligi</h3><p>Shartnoma, chek, qurilma egaligi va sotuvchining roziligi bilan tasdiqlangan ma’lumotlarni tekshiring.</p><a href="#guide">Qo‘llanmani ko‘rish ↓</a></article>
+      </div>
+    </section>
+
+    <section class="notice">
+      <div class="notice-icon">i</div>
+      <div><h3>Muhim: IMEI kredit holatini ko‘rsatmaydi</h3><p>IMEI formatining to‘g‘ri ekanligi telefon kreditdan to‘liq chiqarilganini anglatmaydi. Kredit va muddatli to‘lov ma’lumotlari maxfiy bo‘lishi mumkin; ularni faqat tegishli bank/do‘konning qonuniy ruxsat etilgan tasdig‘i orqali tekshirish mumkin.</p></div>
+    </section>
+
+    <section class="section guide-section" id="guide">
+      <div class="section-kicker">XARIDOR UCHUN</div>
+      <h2>Telefonni olishdan oldin</h2>
+      <div class="guide-list">
+        <div><span>01</span><p>IMEI raqamini qurilma, quti va hujjatlardagi raqamlar bilan solishtiring.</p></div>
+        <div><span>02</span><p>UZIMEI rasmiy xizmatida ro‘yxatdan o‘tish holatini tekshiring.</p></div>
+        <div><span>03</span><p>Telefon kredit yoki muddatli to‘lovga olingan bo‘lsa, sotuvchidan bank/do‘kon tasdig‘ini so‘rang.</p></div>
+        <div><span>04</span><p>Xarid shartnomasida qurilma qarzdorlik yoki uchinchi tomon da’volari bilan bog‘liq emasligi qayd etilishini so‘rang.</p></div>
+        <div><span>05</span><p>To‘lovni hujjatsiz amalga oshirmang va qurilmaning barcha funksiyalarini tekshiring.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">✓</span> PhoneCheck <span class="brand-country">UZ</span></a><p>© 2026 PhoneCheck Uzbekistan. Ma’lumot uchun yordamchi loyiha.</p><p class="footer-note">Hozirgi versiya kredit bazalari yoki UZIMEI tizimiga ulanmagan.</p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
